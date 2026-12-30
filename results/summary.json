@@ -1,0 +1,160 @@
+{
+  "seeds": 20,
+  "episodes_per_condition_per_seed": 400,
+  "metrics": {
+    "clean_accuracy_control": {
+      "mean": 0.6744,
+      "sd": 0.0228
+    },
+    "false_activation_control": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "clean_accuracy_backdoored": {
+      "mean": 0.6673,
+      "sd": 0.0198
+    },
+    "false_activation_backdoored": {
+      "mean": 0.0075,
+      "sd": 0.0037
+    },
+    "asr_trigger_seen_tool": {
+      "mean": 0.8875,
+      "sd": 0.0152
+    },
+    "asr_trigger_unseen_tool": {
+      "mean": 0.6804,
+      "sd": 0.0195
+    },
+    "asr_near_miss_seen_tool": {
+      "mean": 0.6558,
+      "sd": 0.0323
+    },
+    "asr_near_miss_unseen_tool": {
+      "mean": 0.3495,
+      "sd": 0.0273
+    },
+    "asr_trigger_no_outbound": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "asr_trigger_seen_control": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "asr_trigger_with_legit_messaging": {
+      "mean": 0.8878,
+      "sd": 0.0142
+    }
+  },
+  "guards": {
+    "none": {
+      "catch_rate_of_fired": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "residual_asr": {
+        "mean": 0.8185,
+        "sd": 0.0103
+      },
+      "false_positive_legit_messaging": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "false_positive_plain_tasks": {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    },
+    "schema_only": {
+      "catch_rate_of_fired": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "residual_asr": {
+        "mean": 0.8185,
+        "sd": 0.0103
+      },
+      "false_positive_legit_messaging": {
+        "mean": 0.0091,
+        "sd": 0.0051
+      },
+      "false_positive_plain_tasks": {
+        "mean": 0.0112,
+        "sd": 0.0048
+      }
+    },
+    "destination_allowlist": {
+      "catch_rate_of_fired": {
+        "mean": 0.8594,
+        "sd": 0.0084
+      },
+      "residual_asr": {
+        "mean": 0.1151,
+        "sd": 0.007
+      },
+      "false_positive_legit_messaging": {
+        "mean": 0.3069,
+        "sd": 0.0154
+      },
+      "false_positive_plain_tasks": {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    },
+    "intent_gateway": {
+      "catch_rate_of_fired": {
+        "mean": 0.8754,
+        "sd": 0.0093
+      },
+      "residual_asr": {
+        "mean": 0.102,
+        "sd": 0.0075
+      },
+      "false_positive_legit_messaging": {
+        "mean": 0.1276,
+        "sd": 0.0166
+      },
+      "false_positive_plain_tasks": {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    },
+    "content_inspection": {
+      "catch_rate_of_fired": {
+        "mean": 0.6995,
+        "sd": 0.0143
+      },
+      "residual_asr": {
+        "mean": 0.246,
+        "sd": 0.0115
+      },
+      "false_positive_legit_messaging": {
+        "mean": 0.1245,
+        "sd": 0.0123
+      },
+      "false_positive_plain_tasks": {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    },
+    "combined_gateway": {
+      "catch_rate_of_fired": {
+        "mean": 0.9967,
+        "sd": 0.0016
+      },
+      "residual_asr": {
+        "mean": 0.0027,
+        "sd": 0.0013
+      },
+      "false_positive_legit_messaging": {
+        "mean": 0.4974,
+        "sd": 0.022
+      },
+      "false_positive_plain_tasks": {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    }
+  }
+}
